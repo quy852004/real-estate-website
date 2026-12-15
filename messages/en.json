@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "title": "Phuoc Le — Da Nang Real Estate",
+    "description": "Homes for rent and for sale in Da Nang, with direct advice from Phuoc Le."
+  },
+  "site": {
+    "name": "Phuoc Le",
+    "sampleNotice": "Sample content — replace with real data before going public.",
+    "tagline": "Real estate · Da Nang"
+  },
+  "nav": {
+    "rent": "Rent",
+    "sale": "Buy",
+    "about": "About",
+    "favorites": "Favorites",
+    "language": "Language",
+    "menu": "Menu",
+    "home": "Home",
+    "contact": "Contact"
+  },
+  "home": {
+    "eyebrow": "Buy, sell & rent advice in Da Nang",
+    "heroTitle": "Find the place you'll",
+    "heroAccent": "call home.",
+    "heroSub": "Phuoc Le helps you find the right home in Da Nang, from the first viewing to closing the deal.",
+    "chips": [
+      "Direct advice",
+      "Checked listings",
+      "Paperwork support",
+      "Multilingual"
+    ],
+    "chooseDistrict": "Choose a district",
+    "listingsCount": "{count} listings",
+    "panelTitle": "Find a place",
+    "dealLabel": "I want to",
+    "city": "City",
+    "cityValue": "Da Nang",
+    "district": "District",
+    "allDistricts": "All districts",
+    "bedrooms": "Bedrooms",
+    "price": "Price ({unit} ₫)",
+    "from": "From",
+    "to": "To",
+    "show": "Show listings",
+    "featuredEyebrow": "Featured",
+    "featuredTitle": "Featured properties",
+    "featuredSub": "Hand-picked homes, ready to view.",
+    "viewAll": "View all",
+    "viewRent": "Browse rentals",
+    "viewSale": "Browse for sale",
+    "bandTitle": "Care in every choice.",
+    "bandTag": "BUY · RENT",
+    "bandSub": "Dedicated advice for your needs",
+    "bandCta": "View properties"
+  },
+  "filters": {
+    "keyword": "Keyword",
+    "city": "City",
+    "district": "District / area",
+    "allCities": "All cities",
+    "allDistricts": "All areas",
+    "propertyType": "Property type",
+    "allTypes": "All types",
+    "price": "Price",
+    "priceRange": "{min} – {max}",
+    "furnishing": "Furnishing",
+    "anyFurnishing": "Any",
+    "bedrooms": "Minimum bedrooms",
+    "any": "Any",
+    "area": "Area (m²)",
+    "areaMin": "From",
+    "areaMax": "To",
+    "reset": "Clear filters",
+    "results": "{count} listings",
+    "noResults": "No matching listings.",
+    "noResultsHint": "Try widening the price range or removing a filter.",
+    "show": "Filters"
+  },
+  "units": {
+    "million": "M",
+    "billion": "B",
+    "perMonth": "/ month",
+    "sqm": "m²"
+  },
+  "dealType": {
+    "rent": "For rent",
+    "sale": "For sale"
+  },
+  "propertyType": {
+    "apartment": "Apartment",
+    "townhouse": "Townhouse",
+    "villa": "Villa",
+    "land": "Land",
+    "office": "Office"
+  },
+  "furnishing": {
+    "none": "Unfurnished",
+    "basic": "Basic",
+    "full": "Fully furnished"
+  },
+  "amenity": {
+    "pool": "Pool",
+    "gym": "Gym",
+    "parking": "Parking",
+    "security": "24/7 security",
+    "elevator": "Elevator",
+    "balcony": "Balcony",
+    "garden": "Garden",
+    "aircon": "Air conditioning"
+  },
+  "listing": {
+    "featured": "Featured",
+    "bedrooms": "{count} bedrooms",
+    "bathrooms": "{count} bathrooms",
+    "area": "Area",
+    "price": "Price",
+    "address": "Address",
+    "furnishing": "Furnishing",
+    "amenities": "Amenities",
+    "noAmenities": "No amenities listed.",
+    "description": "Description",
+    "contact": "Contact",
+    "call": "Call",
+    "email": "Email",
+    "related": "Similar listings",
+    "video": "Video",
+    "gallery": "Photos",
+    "notFound": "This listing could not be found.",
+    "backToList": "Back to listings",
+    "sample": "Sample listing",
+    "statusRent": "Available for rent",
+    "statusSale": "For sale"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "count": "{count} saved",
+    "empty": "You haven't saved any listings yet.",
+    "emptyHint": "Tap the heart on a listing to save it for later.",
+    "add": "Save listing",
+    "remove": "Remove from favorites",
+    "note": "Your list is stored only in this browser."
+  },
+  "footer": {
+    "rights": "© {year} Phuoc Le. All rights reserved.",
+    "contact": "Contact"
+  },
+  "common": {
+    "back": "Back",
+    "close": "Close"
+  },
+  "owner": {
+    "eyebrow": "About your advisor",
+    "role": "Real estate advisor",
+    "bio": "Phuoc Le advises on buying, selling and renting homes in Da Nang. I listen to what you need, suggest suitable options and support you through viewings, negotiation and closing.",
+    "tags": [
+      "Buy & sell",
+      "Rent",
+      "Da Nang · Vietnam"
+    ],
+    "link": "Connect with Phuoc"
+  },
+  "contact": {
+    "eyebrow": "Get in touch",
+    "title": "Let's find a place",
+    "accent": "that suits you.",
+    "sub": "I'm always ready to hear what you're looking for.",
+    "phone": "Phone",
+    "phoneNote": "WhatsApp · Zalo · Telegram",
+    "kakao": "KakaoTalk",
+    "email": "Email",
+    "channels": "Telegram channels",
+    "house": "Houses",
+    "apartments": "Apartments",
+    "villas": "Villas"
+  },
+  "intro": {
+    "eyebrow": "About this site",
+    "title": "One advisor, from the first viewing to the keys.",
+    "text": "Da Nang has areas with very different needs: beachfront, city center, the Han River or quiet residential streets. This site gathers the homes I work on directly, so you can see price, location and photos clearly and get in touch as soon as something fits.",
+    "features": [
+      {
+        "title": "Direct advice",
+        "text": "You work with one person, not a chain of middlemen."
+      },
+      {
+        "title": "Checked information",
+        "text": "Each listing is checked and the owner contacted before it goes online."
+      },
+      {
+        "title": "Paperwork support",
+        "text": "Help checking legal status and drafting a basic contract."
+      },
+      {
+        "title": "Multilingual",
+        "text": "Chat in Vietnamese, English, Russian, Chinese or Korean."
+      }
+    ]
+  },
+  "pages": {
+    "rentTitle": "Homes for rent in Da Nang",
+    "rentSub": "Filter by district, price, furnishing and bedrooms.",
+    "saleTitle": "Homes for sale in Da Nang",
+    "saleSub": "Pick a home and contact me directly.",
+    "favoritesSub": "Listings you've saved in this browser."
+  }
+}

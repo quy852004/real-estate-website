@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "title": "Phuoc Le — Bất động sản Đà Nẵng",
+    "description": "Tư vấn mua bán và cho thuê nhà tại Đà Nẵng cùng Phuoc Le."
+  },
+  "site": {
+    "name": "Phuoc Le",
+    "sampleNotice": "Nội dung mẫu — thay bằng dữ liệu thật trước khi công khai.",
+    "tagline": "Real estate · Đà Nẵng"
+  },
+  "nav": {
+    "rent": "Thuê",
+    "sale": "Bán",
+    "about": "Giới thiệu",
+    "favorites": "Yêu thích",
+    "language": "Ngôn ngữ",
+    "menu": "Menu",
+    "home": "Trang chủ",
+    "contact": "Liên hệ"
+  },
+  "home": {
+    "eyebrow": "Tư vấn mua bán & cho thuê nhà tại Đà Nẵng",
+    "heroTitle": "Tìm nơi bạn muốn gọi",
+    "heroAccent": "là nhà.",
+    "heroSub": "Phuoc Le đồng hành cùng bạn tìm nhà phù hợp tại Đà Nẵng, từ buổi xem đầu tiên đến khi hoàn tất giao dịch.",
+    "chips": [
+      "Tư vấn trực tiếp",
+      "Tin được kiểm tra",
+      "Hỗ trợ giấy tờ",
+      "Nhiều ngôn ngữ"
+    ],
+    "chooseDistrict": "Chọn quận",
+    "listingsCount": "{count} tin",
+    "panelTitle": "Tìm nhà",
+    "dealLabel": "Nhu cầu",
+    "city": "Thành phố",
+    "cityValue": "Đà Nẵng",
+    "district": "Quận",
+    "allDistricts": "Tất cả quận",
+    "bedrooms": "Phòng ngủ",
+    "price": "Giá ({unit} ₫)",
+    "from": "Từ",
+    "to": "Đến",
+    "show": "Xem tin",
+    "featuredEyebrow": "Nổi bật",
+    "featuredTitle": "Bất động sản nổi bật",
+    "featuredSub": "Những căn được chọn lọc, sẵn sàng để xem ngay.",
+    "viewAll": "Xem tất cả",
+    "viewRent": "Xem nhà cho thuê",
+    "viewSale": "Xem nhà bán",
+    "bandTitle": "Tận tâm trong mỗi lựa chọn.",
+    "bandTag": "MUA · THUÊ",
+    "bandSub": "Tư vấn tận tâm theo nhu cầu của bạn",
+    "bandCta": "Xem bất động sản"
+  },
+  "filters": {
+    "keyword": "Từ khoá",
+    "city": "Thành phố",
+    "district": "Quận / khu vực",
+    "allCities": "Tất cả thành phố",
+    "allDistricts": "Tất cả khu vực",
+    "propertyType": "Loại nhà",
+    "allTypes": "Tất cả loại",
+    "price": "Giá",
+    "priceRange": "{min} – {max}",
+    "furnishing": "Nội thất",
+    "anyFurnishing": "Bất kỳ",
+    "bedrooms": "Phòng ngủ tối thiểu",
+    "any": "Bất kỳ",
+    "area": "Diện tích (m²)",
+    "areaMin": "Từ",
+    "areaMax": "Đến",
+    "reset": "Xoá bộ lọc",
+    "results": "{count} tin",
+    "noResults": "Không có tin phù hợp.",
+    "noResultsHint": "Thử nới rộng giá hoặc xoá bớt bộ lọc.",
+    "show": "Bộ lọc"
+  },
+  "units": {
+    "million": "triệu",
+    "billion": "tỷ",
+    "perMonth": "/ tháng",
+    "sqm": "m²"
+  },
+  "dealType": {
+    "rent": "Cho thuê",
+    "sale": "Bán"
+  },
+  "propertyType": {
+    "apartment": "Căn hộ",
+    "townhouse": "Nhà phố",
+    "villa": "Biệt thự",
+    "land": "Đất",
+    "office": "Văn phòng"
+  },
+  "furnishing": {
+    "none": "Trống",
+    "basic": "Cơ bản",
+    "full": "Đầy đủ"
+  },
+  "amenity": {
+    "pool": "Hồ bơi",
+    "gym": "Phòng gym",
+    "parking": "Chỗ đậu xe",
+    "security": "Bảo vệ 24/7",
+    "elevator": "Thang máy",
+    "balcony": "Ban công",
+    "garden": "Sân vườn",
+    "aircon": "Máy lạnh"
+  },
+  "listing": {
+    "featured": "Nổi bật",
+    "bedrooms": "{count} phòng ngủ",
+    "bathrooms": "{count} phòng tắm",
+    "area": "Diện tích",
+    "price": "Giá",
+    "address": "Địa chỉ",
+    "furnishing": "Nội thất",
+    "amenities": "Tiện ích",
+    "noAmenities": "Chưa có thông tin tiện ích.",
+    "description": "Mô tả",
+    "contact": "Liên hệ",
+    "call": "Gọi",
+    "email": "Gửi email",
+    "related": "Tin tương tự",
+    "video": "Video",
+    "gallery": "Hình ảnh",
+    "notFound": "Không tìm thấy tin này.",
+    "backToList": "Quay lại danh sách",
+    "sample": "Tin mẫu",
+    "statusRent": "Đang cho thuê",
+    "statusSale": "Đang rao bán"
+  },
+  "favorites": {
+    "title": "Yêu thích",
+    "count": "{count} tin đã lưu",
+    "empty": "Bạn chưa lưu tin nào.",
+    "emptyHint": "Nhấn biểu tượng trái tim trên thẻ tin để lưu lại xem sau.",
+    "add": "Lưu tin",
+    "remove": "Bỏ lưu",
+    "note": "Danh sách chỉ lưu trên trình duyệt này."
+  },
+  "footer": {
+    "rights": "© {year} Phuoc Le. Bảo lưu mọi quyền.",
+    "contact": "Liên hệ"
+  },
+  "common": {
+    "back": "Quay lại",
+    "close": "Đóng"
+  },
+  "owner": {
+    "eyebrow": "Về chuyên viên",
+    "role": "Chuyên viên tư vấn",
+    "bio": "Phuoc Le tư vấn mua bán và cho thuê nhà tại Đà Nẵng. Tôi lắng nghe nhu cầu, giới thiệu lựa chọn phù hợp và hỗ trợ khách hàng trong suốt quá trình xem nhà, thương lượng và hoàn tất giao dịch.",
+    "tags": [
+      "Mua bán",
+      "Cho thuê",
+      "Đà Nẵng · Việt Nam"
+    ],
+    "link": "Kết nối cùng Phuoc"
+  },
+  "contact": {
+    "eyebrow": "Kết nối với tôi",
+    "title": "Cùng tìm một",
+    "accent": "nơi chốn phù hợp.",
+    "sub": "Tôi luôn sẵn sàng lắng nghe điều bạn đang tìm kiếm.",
+    "phone": "Điện thoại",
+    "phoneNote": "WhatsApp · Zalo · Telegram",
+    "kakao": "KakaoTalk",
+    "email": "Email",
+    "channels": "Kênh Telegram",
+    "house": "Nhà ở",
+    "apartments": "Căn hộ",
+    "villas": "Biệt thự"
+  },
+  "intro": {
+    "eyebrow": "Giới thiệu chung",
+    "title": "Một người tư vấn, từ buổi xem đầu tiên đến khi nhận nhà.",
+    "text": "Đà Nẵng có nhiều khu vực với nhu cầu rất khác nhau: ven biển, trung tâm, bên sông Hàn hay khu dân cư yên tĩnh. Website này gom các căn nhà tôi đang làm việc trực tiếp, để bạn xem giá, vị trí và hình ảnh rõ ràng rồi liên hệ ngay khi thấy phù hợp.",
+    "features": [
+      {
+        "title": "Tư vấn trực tiếp",
+        "text": "Bạn làm việc thẳng với một người, không qua nhiều trung gian."
+      },
+      {
+        "title": "Thông tin được kiểm tra",
+        "text": "Mỗi tin đều được kiểm tra thông tin và liên hệ chủ nhà trước khi đăng."
+      },
+      {
+        "title": "Hỗ trợ giấy tờ",
+        "text": "Hỗ trợ kiểm tra pháp lý và soạn hợp đồng cơ bản."
+      },
+      {
+        "title": "Nhiều ngôn ngữ",
+        "text": "Trao đổi bằng tiếng Việt, Anh, Nga, Trung hoặc Hàn."
+      }
+    ]
+  },
+  "pages": {
+    "rentTitle": "Nhà cho thuê tại Đà Nẵng",
+    "rentSub": "Lọc theo quận, giá, nội thất và số phòng.",
+    "saleTitle": "Nhà bán tại Đà Nẵng",
+    "saleSub": "Chọn căn phù hợp rồi liên hệ trực tiếp.",
+    "favoritesSub": "Những tin bạn đã lưu trên trình duyệt này."
+  }
+}

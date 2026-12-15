@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "title": "Phuoc Le — 岘港房地产",
+    "description": "岘港租房与买房，由 Phuoc Le 亲自提供咨询。"
+  },
+  "site": {
+    "name": "Phuoc Le",
+    "sampleNotice": "示例内容——公开前请替换为真实数据。",
+    "tagline": "房地产 · 岘港"
+  },
+  "nav": {
+    "rent": "租房",
+    "sale": "买房",
+    "about": "关于",
+    "favorites": "收藏",
+    "language": "语言",
+    "menu": "菜单",
+    "home": "首页",
+    "contact": "联系我"
+  },
+  "home": {
+    "eyebrow": "岘港买房、卖房与租房咨询",
+    "heroTitle": "找到您想称之为",
+    "heroAccent": "家的地方。",
+    "heroSub": "Phuoc Le 陪您在岘港找到合适的住处，从第一次看房到完成交易。",
+    "chips": [
+      "亲自咨询",
+      "房源核实",
+      "协助办理手续",
+      "多语言沟通"
+    ],
+    "chooseDistrict": "选择区域",
+    "listingsCount": "{count} 条房源",
+    "panelTitle": "找房",
+    "dealLabel": "需求",
+    "city": "城市",
+    "cityValue": "岘港",
+    "district": "区域",
+    "allDistricts": "所有区域",
+    "bedrooms": "卧室",
+    "price": "价格（{unit} ₫）",
+    "from": "最低",
+    "to": "最高",
+    "show": "查看房源",
+    "featuredEyebrow": "精选",
+    "featuredTitle": "精选房源",
+    "featuredSub": "精心挑选，随时可看。",
+    "viewAll": "查看全部",
+    "viewRent": "浏览出租",
+    "viewSale": "浏览出售",
+    "bandTitle": "用心对待每一次选择。",
+    "bandTag": "买房 · 租房",
+    "bandSub": "根据您的需求提供用心咨询",
+    "bandCta": "查看房源"
+  },
+  "filters": {
+    "keyword": "关键词",
+    "city": "城市",
+    "district": "区域",
+    "allCities": "所有城市",
+    "allDistricts": "所有区域",
+    "propertyType": "房屋类型",
+    "allTypes": "所有类型",
+    "price": "价格",
+    "priceRange": "{min} – {max}",
+    "furnishing": "家具",
+    "anyFurnishing": "不限",
+    "bedrooms": "最少卧室数",
+    "any": "不限",
+    "area": "面积（m²）",
+    "areaMin": "最小",
+    "areaMax": "最大",
+    "reset": "清除筛选",
+    "results": "共 {count} 条",
+    "noResults": "没有符合条件的房源。",
+    "noResultsHint": "试试放宽价格范围或减少筛选条件。",
+    "show": "筛选"
+  },
+  "units": {
+    "million": "百万",
+    "billion": "十亿",
+    "perMonth": "/ 月",
+    "sqm": "m²"
+  },
+  "dealType": {
+    "rent": "出租",
+    "sale": "出售"
+  },
+  "propertyType": {
+    "apartment": "公寓",
+    "townhouse": "联排住宅",
+    "villa": "别墅",
+    "land": "土地",
+    "office": "办公室"
+  },
+  "furnishing": {
+    "none": "无家具",
+    "basic": "基础家具",
+    "full": "家具齐全"
+  },
+  "amenity": {
+    "pool": "游泳池",
+    "gym": "健身房",
+    "parking": "停车位",
+    "security": "24 小时安保",
+    "elevator": "电梯",
+    "balcony": "阳台",
+    "garden": "花园",
+    "aircon": "空调"
+  },
+  "listing": {
+    "featured": "精选",
+    "bedrooms": "{count} 间卧室",
+    "bathrooms": "{count} 间卫生间",
+    "area": "面积",
+    "price": "价格",
+    "address": "地址",
+    "furnishing": "家具",
+    "amenities": "配套设施",
+    "noAmenities": "暂无配套信息。",
+    "description": "房源描述",
+    "contact": "联系方式",
+    "call": "致电",
+    "email": "发送邮件",
+    "related": "相似房源",
+    "video": "视频",
+    "gallery": "图片",
+    "notFound": "未找到该房源。",
+    "backToList": "返回列表",
+    "sample": "示例房源",
+    "statusRent": "出租中",
+    "statusSale": "出售中"
+  },
+  "favorites": {
+    "title": "收藏",
+    "count": "已收藏 {count} 条",
+    "empty": "您还没有收藏任何房源。",
+    "emptyHint": "点击房源上的爱心即可收藏，方便以后查看。",
+    "add": "收藏房源",
+    "remove": "取消收藏",
+    "note": "收藏列表仅保存在此浏览器中。"
+  },
+  "footer": {
+    "rights": "© {year} Phuoc Le。保留所有权利。",
+    "contact": "联系"
+  },
+  "common": {
+    "back": "返回",
+    "close": "关闭"
+  },
+  "owner": {
+    "eyebrow": "关于顾问",
+    "role": "房地产顾问",
+    "bio": "Phuoc Le 为岘港的买房、卖房与租房提供咨询。我会倾听您的需求，推荐合适的房源，并在看房、议价和成交全过程中协助您。",
+    "tags": [
+      "买卖",
+      "租赁",
+      "岘港 · 越南"
+    ],
+    "link": "联系 Phuoc"
+  },
+  "contact": {
+    "eyebrow": "联系我",
+    "title": "一起找到",
+    "accent": "合适的住处。",
+    "sub": "我随时愿意倾听您的需求。",
+    "phone": "电话",
+    "phoneNote": "WhatsApp · Zalo · Telegram",
+    "kakao": "KakaoTalk",
+    "email": "邮箱",
+    "channels": "Telegram 频道",
+    "house": "住宅",
+    "apartments": "公寓",
+    "villas": "别墅"
+  },
+  "intro": {
+    "eyebrow": "网站简介",
+    "title": "一位顾问，从第一次看房到拿钥匙。",
+    "text": "岘港各区域需求差异很大：海边、市中心、韩江沿岸，或安静的居住区。本站汇集我直接负责的房源，让您清楚看到价格、位置和照片，合适就可以立即联系。",
+    "features": [
+      {
+        "title": "亲自咨询",
+        "text": "您只需对接一个人，无需经过多层中介。"
+      },
+      {
+        "title": "信息核实",
+        "text": "每条房源上线前都会核实信息并联系业主。"
+      },
+      {
+        "title": "协助办理手续",
+        "text": "协助核查产权情况并起草基础合同。"
+      },
+      {
+        "title": "多语言沟通",
+        "text": "可用越南语、英语、俄语、中文或韩语交流。"
+      }
+    ]
+  },
+  "pages": {
+    "rentTitle": "岘港出租房源",
+    "rentSub": "按区域、价格、家具和卧室数筛选。",
+    "saleTitle": "岘港出售房源",
+    "saleSub": "选好房源后可直接联系我。",
+    "favoritesSub": "您在此浏览器中收藏的房源。"
+  }
+}

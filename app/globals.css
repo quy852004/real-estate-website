@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+/*
+  Hệ giao diện: nền sáng (mist) + các khối tối (navy) xen kẽ.
+  Mọi thành phần dùng token màu, nên bọc trong .dark-surface hoặc .light-surface là tự đổi tông.
+*/
+:root, .light-surface {
+  --bg: #f2f5f8;
+  --surface: #ffffff;
+  --glass: rgb(255 255 255 / 0.9);
+  --glass-shadow: 0 14px 34px -22px rgb(14 34 51 / 0.4);
+  --field: #ffffff;
+  --lavender: rgb(23 68 106 / 0.09);     /* nền huy hiệu */
+  --border: rgb(14 34 51 / 0.11);
+  --border-strong: #7d8b9b;
+  --ink: #0e2233;
+  --muted: #46586a;
+  --primary: #17446a;
+  --primary-hover: #0f3452;
+  --on-primary: #ffffff;
+  --lavender-ink: #17446a;
+  --accent: #246a99;
+  --success: #0f6b42;
+  --warning: #8a5a0b;
+  --danger: #b42323;
+}
+.dark-surface {
+  --bg: #0b1a28;
+  --surface: rgb(255 255 255 / 0.06);
+  --glass: rgb(255 255 255 / 0.08);
+  --glass-shadow: none;
+  --field: rgb(255 255 255 / 0.08);
+  --lavender: rgb(255 255 255 / 0.1);
+  --border: rgb(255 255 255 / 0.15);
+  --border-strong: rgb(255 255 255 / 0.45);
+  --ink: #eaf1f7;
+  --muted: #b9c6d2;
+  --primary: #eaf2f8;
+  --primary-hover: #ffffff;
+  --on-primary: #0b1a28;
+  --lavender-ink: #d3e5f4;
+  --accent: #8cc6f0;
+  --success: #5fd3a0;
+  --warning: #e8b75a;
+  --danger: #ff9a9a;
+}
+.dark-surface, .light-surface { color: var(--ink); }
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-lavender: var(--lavender);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-on-primary: var(--on-primary);
+  --color-lavender-ink: var(--lavender-ink);
+  --color-accent: var(--accent);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-navy: #0f2638;
+  --color-navy-deep: #0b1a28;
+  --color-gold: #d6b97c;
+  --font-sans: "Inter Variable", "PingFang SC", "Noto Sans SC", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+  --font-display: "Playfair Display Variable", Georgia, "Noto Serif SC", "Noto Serif KR", "Songti SC", serif;
+  --radius-sm: 14px;
+  --radius-md: 22px;
+  --container-page: 1120px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+@utility font-display { font-family: var(--font-display); letter-spacing: -0.01em; }
+
+/* Kính mờ */
+@utility glass {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+  backdrop-filter: blur(18px) saturate(1.4);
+  box-shadow: var(--glass-shadow);
+}
+@utility field { background: var(--field); }
+@utility bar-dark {
+  background: rgb(11 26 40 / 0.72);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+  backdrop-filter: blur(18px) saturate(1.4);
+}
+
+/* Lớp phủ trên ảnh nền: chỉnh số để nền tối/nhạt hơn. */
+:root { --hero-a: 0.9; --hero-b: 0.74; --hero-c: 0.5; --band-top: 0.45; }
+.hero-shade {
+  background:
+    linear-gradient(180deg, rgb(8 20 32 / 0) 70%, rgb(8 20 32 / 0.9) 100%),
+    linear-gradient(100deg, rgb(8 20 32 / var(--hero-a)) 0%, rgb(8 20 32 / var(--hero-b)) 48%, rgb(8 20 32 / var(--hero-c)) 100%);
+}
+.band-shade {
+  background: linear-gradient(180deg, rgb(11 26 40 / var(--band-top)) 0%, rgb(11 26 40 / 0.55) 55%, #0f2638 100%);
+}
+.card-scrim { background: linear-gradient(0deg, rgb(8 20 32 / 0.72) 0%, rgb(8 20 32 / 0) 100%); }
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass { background: var(--surface); }
+  .bar-dark { background: rgb(11 26 40 / 0.96); }
+}
+
+::placeholder { color: var(--muted); opacity: 1; }
+::selection { background: var(--accent); color: #0b1a28; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
