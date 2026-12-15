@@ -3,7 +3,7 @@ const PHONE_RAW = "+84972104427";
 
 export const SITE = {
   name: "Phuoc Le",
-  phone: "+84 972.104.427",
+  phone: "+84 972 104 427",
   phoneRaw: PHONE_RAW,
   email: "leephuoc5104@gmail.com",
   kakao: "phuocle514",

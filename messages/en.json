@@ -5,7 +5,6 @@
   },
   "site": {
     "name": "Phuoc Le",
-    "sampleNotice": "Sample content — replace with real data before going public.",
     "tagline": "Real estate · Da Nang"
   },
   "nav": {
@@ -23,12 +22,7 @@
     "heroTitle": "Find the place you'll",
     "heroAccent": "call home.",
     "heroSub": "Phuoc Le helps you find the right home in Da Nang, from the first viewing to closing the deal.",
-    "chips": [
-      "Direct advice",
-      "Checked listings",
-      "Paperwork support",
-      "Multilingual"
-    ],
+    "chips": ["Direct advice", "Checked listings", "Paperwork support", "Multilingual"],
     "chooseDistrict": "Choose a district",
     "listingsCount": "{count} listings",
     "panelTitle": "Find a place",
@@ -152,11 +146,7 @@
     "eyebrow": "About your advisor",
     "role": "Real estate advisor",
     "bio": "Phuoc Le advises on buying, selling and renting homes in Da Nang. I listen to what you need, suggest suitable options and support you through viewings, negotiation and closing.",
-    "tags": [
-      "Buy & sell",
-      "Rent",
-      "Da Nang · Vietnam"
-    ],
+    "tags": ["Buy & sell", "Rent", "Da Nang · Vietnam"],
     "link": "Connect with Phuoc"
   },
   "contact": {
