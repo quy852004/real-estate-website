@@ -134,7 +134,7 @@ export function Contact({ m }: { m: Messages }) {
                 <a href={`tel:${SITE.phoneRaw}`} className="mr-2 inline-flex items-center gap-2 text-base font-semibold hover:text-primary"><Phone size={16} />{SITE.phone}</a>
                 <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer" className={chip}>WhatsApp</a>
                 <a href={SITE.zalo} target="_blank" rel="noopener noreferrer" className={chip}>Zalo</a>
-                <a href={SITE.telegram} target="_blank" rel="noopener noreferrer" className={chip}>Telegram</a>
+                <a href={SITE.facebook} target="_blank" rel="noopener noreferrer" className={chip}>Facebook</a>
               </dd>
             </div>
             <div className="flex flex-wrap gap-x-10 gap-y-3">
@@ -144,6 +144,7 @@ export function Contact({ m }: { m: Messages }) {
             <div>
               <dt className="text-muted">{c.channels}</dt>
               <dd className="mt-2 flex flex-wrap gap-2">
+                <a href={SITE.telegram} target="_blank" rel="noopener noreferrer" className={chip}>Telegram</a>
                 <a href={SITE.channels.house} target="_blank" rel="noopener noreferrer" className={chip}>{c.house}</a>
                 <a href={SITE.channels.apartments} target="_blank" rel="noopener noreferrer" className={chip}>{c.apartments}</a>
                 <a href={SITE.channels.villas} target="_blank" rel="noopener noreferrer" className={chip}>{c.villas}</a>

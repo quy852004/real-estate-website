@@ -21,6 +21,7 @@ export default function Footer({ m }: { m: Messages }) {
             <a href={SITE.whatsapp} className="hover:text-primary" target="_blank" rel="noopener noreferrer">WhatsApp</a>
             <a href={SITE.zalo} className="hover:text-primary" target="_blank" rel="noopener noreferrer">Zalo</a>
             <a href={SITE.telegram} className="hover:text-primary" target="_blank" rel="noopener noreferrer">Telegram</a>
+            <a href={SITE.facebook} className="hover:text-primary" target="_blank" rel="noopener noreferrer">Facebook</a>
           </p>
           <p className="text-muted"><MessageCircle size={14} className="mr-2 inline" />KakaoTalk: {SITE.kakao}</p>
         </div>

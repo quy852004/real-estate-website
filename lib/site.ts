@@ -9,6 +9,7 @@ export const SITE = {
   kakao: "phuocle514",
   whatsapp: `https://wa.me/${PHONE_RAW.replace("+", "")}`,
   zalo: `https://zalo.me/${PHONE_RAW.replace("+", "")}`,
+  facebook: "https://www.facebook.com/phuoclerealty.thh",
   telegram: `https://t.me/@phuocle0501`,
   channels: {
     house: "https://t.me/HouseDaNangTHH",
