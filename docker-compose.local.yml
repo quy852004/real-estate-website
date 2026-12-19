@@ -1,0 +1,6 @@
+# Chỉ dùng để thử trên máy của bạn (Docker Desktop): mở website ở http://localhost:3000, không cần Caddy/tên miền.
+# Lệnh: docker compose -f docker-compose.yml -f docker-compose.local.yml up -d --build web
+services:
+  web:
+    ports:
+      - "3000:3000"
