@@ -159,3 +159,8 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Runtime data and uploaded media (persisted on the VPS, never deploy from Git)
+/storage/data/listings.json
+/storage/uploads/*
+!/storage/uploads/.gitkeep

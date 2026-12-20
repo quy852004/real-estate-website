@@ -38,7 +38,10 @@ jobs:
             -o IdentitiesOnly=yes \
             "$VPS_USER@$VPS_HOST" \
             'cd /var/www/real-estate &&
+             data_backup=$(mktemp) &&
+             if [ -f storage/data/listings.json ]; then cp storage/data/listings.json "$data_backup"; else rm -f "$data_backup"; fi &&
              git fetch origin main &&
              git reset --hard origin/main &&
+             if [ -f "$data_backup" ]; then mkdir -p storage/data && cp "$data_backup" storage/data/listings.json && rm -f "$data_backup"; fi &&
              docker compose up -d --build web &&
              docker compose ps'
