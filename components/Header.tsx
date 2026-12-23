@@ -30,7 +30,7 @@ export default function Header({ locale, nav, name, tagline }: Props) {
     <header className="dark-surface bar-dark sticky top-0 z-30 border-b border-border">
       <div className="mx-auto flex h-[72px] max-w-[var(--container-page)] items-center gap-4 px-4">
         <Link href={`/${locale}`} className="flex items-center gap-3">
-          <span className="font-display grid h-10 w-10 place-items-center rounded-full border border-border-strong text-lg font-semibold">P</span>
+          <img src="/brand/logo-mark.svg" alt="" width={40} height={40} className="h-10 w-10 shrink-0 rounded-full" />
           <span className="leading-tight">
             <span className="font-display block text-lg font-semibold">{name}</span>
             <span className="block text-[10px] uppercase tracking-[0.18em] text-muted">{tagline}</span>
