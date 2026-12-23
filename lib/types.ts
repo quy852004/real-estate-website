@@ -1,16 +1,23 @@
 export type DealType = "rent" | "sale";
 export type PropertyType = "apartment" | "townhouse" | "villa" | "land" | "office";
 export type Furnishing = "none" | "basic" | "full";
-export type Amenity = "pool" | "gym" | "parking" | "security" | "elevator" | "balcony" | "garden" | "aircon";
+export type Amenity = "pool" | "gym" | "parking" | "security" | "elevator" | "balcony" | "garden" | "aircon" | "seaView" | "riverView" | "cityView" | "washingMachine" | "dryer" | "dishwasher";
 
 export interface Contact { name: string; phone: string; email: string }
+
+export type TranslatedLocale = "en" | "ru" | "zh" | "ko";
+export interface ListingText {
+  title: string;
+  description: string;
+  address: string;
+}
 
 export interface Listing {
   id: string;
   dealType: DealType;
   propertyType: PropertyType;
-  title: string;          // giữ nguyên ngôn ngữ lúc nhập
-  description: string;    // giữ nguyên ngôn ngữ lúc nhập
+  title: string;          // ngôn ngữ gốc lúc nhập
+  description: string;    // ngôn ngữ gốc lúc nhập
   price: number;          // VND; tin thuê là giá mỗi tháng
   area: number;           // m²
   bedrooms: number;
@@ -26,4 +33,5 @@ export interface Listing {
   featured: boolean;
   sample?: boolean;       // tin mẫu, xoá cờ này khi thay bằng tin thật
   createdAt: string;
+  translations?: Partial<Record<TranslatedLocale, ListingText>>;
 }

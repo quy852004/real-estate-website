@@ -87,7 +87,7 @@
   },
   "propertyType": {
     "apartment": "아파트",
-    "townhouse": "타운하우스",
+    "townhouse": "주택",
     "villa": "빌라",
     "land": "토지",
     "office": "사무실"
@@ -105,7 +105,13 @@
     "elevator": "엘리베이터",
     "balcony": "발코니",
     "garden": "정원",
-    "aircon": "에어컨"
+    "aircon": "에어컨",
+    "seaView": "?? ??",
+    "riverView": "? ??",
+    "cityView": "?? ??",
+    "washingMachine": "???",
+    "dryer": "???",
+    "dishwasher": "?????"
   },
   "listing": {
     "featured": "추천",

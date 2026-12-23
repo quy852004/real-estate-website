@@ -3,7 +3,7 @@ import { MapPin, ArrowRight } from "lucide-react";
 import type { Listing } from "@/lib/types";
 import type { Locale } from "@/i18n/config";
 import type { Messages } from "@/lib/i18n";
-import { formatPrice, t } from "@/lib/format";
+import { formatPrice, localizedField, t } from "@/lib/format";
 import FavoriteButton from "./FavoriteButton";
 
 export const Badge = ({ children }: { children: React.ReactNode }) => (
@@ -28,7 +28,7 @@ export default function ListingCard({ l, locale, m }: { l: Listing; locale: Loca
       <div className="space-y-3 p-5">
         <p className="flex items-center gap-1.5 text-sm text-muted"><MapPin size={14} />{l.district}, {l.city}</p>
         <h3 className="font-display text-[1.375rem] font-semibold leading-snug">
-          <Link href={href} className="after:absolute after:inset-0 after:content-[''] hover:text-primary">{l.title}</Link>
+          <Link href={href} className="after:absolute after:inset-0 after:content-[''] hover:text-primary">{localizedField(l, locale, "title")}</Link>
         </h3>
         <p className="text-sm text-muted">{specs.join(" · ")}</p>
         <div className="flex items-center justify-between border-t border-border pt-4">

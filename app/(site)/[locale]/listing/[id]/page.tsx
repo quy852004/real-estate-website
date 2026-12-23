@@ -4,7 +4,7 @@ import { ChevronLeft, Phone, Mail, MapPin, MessageCircle, Facebook, Send } from 
 import { isLocale } from "@/i18n/config";
 import { getMessages } from "@/lib/i18n";
 import { readListings, relatedTo } from "@/lib/listings";
-import { formatPrice, t, youtubeId } from "@/lib/format";
+import { formatPrice, localizedField, t, youtubeId } from "@/lib/format";
 import Gallery from "@/components/Gallery";
 import FavoriteButton from "@/components/FavoriteButton";
 import ListingCard, { Badge } from "@/components/ListingCard";
@@ -53,15 +53,15 @@ export default async function Detail({ params }: { params: Promise<{ locale: str
               {l.featured && <Badge>{L.featured}</Badge>}
               {l.sample && <Badge>{L.sample}</Badge>}
             </div>
-            <h1 className="font-display mt-3 text-[2rem] font-semibold leading-tight sm:text-[2.5rem]">{l.title}</h1>
+            <h1 className="font-display mt-3 text-[2rem] font-semibold leading-tight sm:text-[2.5rem]">{localizedField(l, locale, "title")}</h1>
             <p className="mt-2 flex items-center gap-1.5 text-muted">
               <MapPin size={16} />
-              {l.address}, {l.district}, {l.city}
+              {localizedField(l, locale, "address")}, {l.district}, {l.city}
             </p>
           </div>
           <section>
             <h2 className="mb-2 text-lg font-semibold">{L.description}</h2>
-            <p className="max-w-[68ch] whitespace-pre-line">{l.description}</p>
+            <p className="max-w-[68ch] whitespace-pre-line">{localizedField(l, locale, "description")}</p>
           </section>
           <section>
             <h2 className="mb-3 text-lg font-semibold">{L.amenities}</h2>

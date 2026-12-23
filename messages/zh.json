@@ -87,7 +87,7 @@
   },
   "propertyType": {
     "apartment": "公寓",
-    "townhouse": "联排住宅",
+    "townhouse": "住宅",
     "villa": "别墅",
     "land": "土地",
     "office": "办公室"
@@ -105,7 +105,13 @@
     "elevator": "电梯",
     "balcony": "阳台",
     "garden": "花园",
-    "aircon": "空调"
+    "aircon": "空调",
+    "seaView": "??",
+    "riverView": "??",
+    "cityView": "????",
+    "washingMachine": "???",
+    "dryer": "???",
+    "dishwasher": "???"
   },
   "listing": {
     "featured": "精选",

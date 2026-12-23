@@ -2,7 +2,7 @@ import type { Listing, Amenity } from "./types";
 import { DISTRICTS } from "./districts";
 
 const DEAL = ["rent", "sale"], TYPES = ["apartment", "townhouse", "villa", "land", "office"],
-  FURN = ["none", "basic", "full"], AMEN = ["pool", "gym", "parking", "security", "elevator", "balcony", "garden", "aircon"];
+  FURN = ["none", "basic", "full"], AMEN = ["pool", "gym", "parking", "security", "elevator", "balcony", "garden", "aircon", "seaView", "riverView", "cityView", "washingMachine", "dryer", "dishwasher"];
 
 type R = { listing: Listing; error?: undefined } | { listing?: undefined; error: string };
 const str = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
@@ -45,6 +45,7 @@ export function parseListing(raw: any, id: string, prev?: Listing): R {
       furnishing: raw.furnishing, address, district, city,
       amenities: (Array.isArray(raw.amenities) ? raw.amenities : []).filter((a: string) => AMEN.includes(a)) as Amenity[],
       images, video, contact, featured: !!raw.featured, createdAt: prev?.createdAt ?? new Date().toISOString().slice(0, 10),
+      ...(prev?.translations ? { translations: prev.translations } : {}),
     },
   };
 }

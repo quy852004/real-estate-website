@@ -69,7 +69,13 @@ export default function AdminApp({ initial }: { initial: Listing[] }) {
       contact: { name: d.cName, phone: d.cPhone, email: d.cEmail } };
     try {
       const j = await call("/api/admin/listings", { method: d.id ? "PUT" : "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
-      setItems(j.items); setD(null); setMsg({ ok: true, text: d.id ? "Đã lưu thay đổi." : "Đã thêm tin mới." });
+      setItems(j.items); setD(null);
+      const base = d.id ? "Đã lưu thay đổi" : "Đã thêm tin mới";
+      const suffix = j.translationStatus === "translated" ? " và tự động dịch sang 4 ngôn ngữ."
+        : j.translationStatus === "skipped_no_key" ? " (chưa cấu hình GEMINI_API_KEY nên chưa tự động dịch)."
+        : j.translationStatus === "error" ? " (tự động dịch gặp lỗi, tạm giữ bản gốc)."
+        : ".";
+      setMsg({ ok: j.translationStatus !== "error", text: `${base}${suffix}` });
       window.scrollTo({ top: 0 });
     } catch (e) { setMsg({ ok: false, text: (e as Error).message }); }
     setBusy(false);

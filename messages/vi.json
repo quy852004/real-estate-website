@@ -87,7 +87,7 @@
   },
   "propertyType": {
     "apartment": "Căn hộ",
-    "townhouse": "Nhà phố",
+    "townhouse": "Nhà",
     "villa": "Biệt thự",
     "land": "Đất",
     "office": "Văn phòng"
@@ -105,7 +105,13 @@
     "elevator": "Thang máy",
     "balcony": "Ban công",
     "garden": "Sân vườn",
-    "aircon": "Máy lạnh"
+    "aircon": "Máy lạnh",
+    "seaView": "View bi\u1ec3n",
+    "riverView": "View s\u00f4ng",
+    "cityView": "View th\u00e0nh ph\u1ed1",
+    "washingMachine": "M\u00e1y gi\u1eb7t",
+    "dryer": "M\u00e1y s\u1ea5y",
+    "dishwasher": "M\u00e1y r\u1eeda ch\u00e9n"
   },
   "listing": {
     "featured": "Nổi bật",

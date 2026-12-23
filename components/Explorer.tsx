@@ -4,7 +4,7 @@ import { SlidersHorizontal } from "lucide-react";
 import type { Listing, DealType } from "@/lib/types";
 import type { Locale } from "@/i18n/config";
 import type { Messages } from "@/lib/i18n";
-import { formatPrice, normalize, t } from "@/lib/format";
+import { formatPrice, localizedField, normalize, t } from "@/lib/format";
 import ListingCard from "./ListingCard";
 
 const field = "h-11 w-full rounded-sm border border-border-strong field px-3 text-ink";
@@ -34,7 +34,7 @@ export default function Explorer({ listings, deal, locale, m, initial = {} }: {
   const shown = useMemo(() => {
     const q = normalize(f.q.trim());
     return listings.filter((l) =>
-      (!q || normalize(`${l.title} ${l.address} ${l.district} ${l.city}`).includes(q)) &&
+      (!q || normalize(`${l.title} ${localizedField(l, locale, "title")} ${l.address} ${localizedField(l, locale, "address")} ${l.district} ${l.city}`).includes(q)) &&
       (!f.city || l.city === f.city) && (!f.district || l.district === f.district) &&
       (!f.type || l.propertyType === f.type) && (!f.furn || l.furnishing === f.furn) &&
       l.bedrooms >= f.beds && l.price >= f.pmin && l.price <= f.pmax &&

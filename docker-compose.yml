@@ -9,6 +9,11 @@ services:
       # Dữ liệu thật nằm ngoài container, nên cập nhật code không làm mất tin và ảnh
       - ./storage/data:/app/data
       - ./storage/uploads:/app/public/uploads
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"   # mỗi file nhật ký tối đa 10 MB, giữ 3 file: tránh đầy ổ đĩa
+        max-file: "3"
 
   caddy:
     image: caddy:2
@@ -24,6 +29,11 @@ services:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy_data:/data
       - caddy_config:/config
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"   # mỗi file nhật ký tối đa 10 MB, giữ 3 file: tránh đầy ổ đĩa
+        max-file: "3"
 
 volumes:
   caddy_data:
