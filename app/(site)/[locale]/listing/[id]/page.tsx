@@ -116,7 +116,16 @@ export default async function Detail({ params }: { params: Promise<{ locale: str
                 </div>
               ))}
             </dl>
-            <div className="mt-5 flex items-center gap-3">
+            <div className="mt-5 h-52 w-full overflow-hidden rounded-xl border border-border bg-lavender/40">
+              <iframe
+                title={`${localizedField(l, locale, "title")} - Map`}
+                src={`https://maps.google.com/maps?q=${encodeURIComponent([l.address, l.district, l.city].filter(Boolean).join(", "))}&z=14&ie=UTF8&output=embed`}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                className="h-full w-full border-0"
+              />
+            </div>
+            <div className="mt-4 flex items-center gap-3">
               <a
                 href={`tel:${l.contact.phone.replace(/\s/g, "")}`}
                 className="inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-full bg-primary text-sm font-semibold text-on-primary transition hover:bg-primary-hover">
