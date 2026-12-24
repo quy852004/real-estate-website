@@ -6,6 +6,6 @@ export function middleware(req: NextRequest) {
   if (locales.some((l) => pathname === `/${l}` || pathname.startsWith(`/${l}/`))) return;
   const url = req.nextUrl.clone();
   url.pathname = `/vi${pathname === "/" ? "" : pathname}`;
-  return NextResponse.redirect(url);
+  return NextResponse.redirect(url, 308);
 }
 export const config = { matcher: ["/((?!admin|api|_next|samples|uploads|.*\\..*).*)"] };
